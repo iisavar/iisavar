@@ -8,7 +8,7 @@ Ingeniero Biotecnólogo y estudiante de la Maestría en Inteligencia Artificial.
 
 ### Publicación
 
-**Do Home Digital Resources Bridge or Widen the Achievement Gap? Evidence from PISA 2022 in Latin America and the Caribbean.** Isa-Vargas, I., y Fajardo-Aguilar, P. J. (2026). *Education Sciences*, 16(10), 1709. [doi.org/10.3390/educsci16101709](https://doi.org/10.3390/educsci16101709) · Código: [pisa2022-lac](https://github.com/iisavar/pisa2022-lac)
+**Do Home Digital Resources Bridge or Widen the Achievement Gap? Evidence from PISA 2022 in Latin America and the Caribbean.** Torres-Ordóñez, L. H., Isa-Vargas, I., Fajardo-Aguilar, P. J., Romero Mendoza, S. I., Cárdenas Dávila, V. G., y Calderón Cisneros, J. T. (2026). *Education Sciences*, 16(10), 1709. [doi.org/10.3390/educsci16101709](https://doi.org/10.3390/educsci16101709) · Código: [pisa2022-lac](https://github.com/iisavar/pisa2022-lac)
 
 ### Proyectos
 
