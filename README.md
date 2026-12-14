@@ -27,4 +27,4 @@ Python · R · Excel y Google Sheets · Quarto y LaTeX · Git y GitHub · Netlif
 
 ### Contacto
 
-[Web personal](https://iisav.netlify.app) · [LinkedIn](https://www.linkedin.com/in/ignacio-isa-vargas-a6b853224/) · [ORCID](https://orcid.org/0009-0007-9837-4500)
+[Web personal](https://iisav.netlify.app) · [LinkedIn](https://www.linkedin.com/in/ignacioisav/) · [ORCID](https://orcid.org/0009-0007-9837-4500)
